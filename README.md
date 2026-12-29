@@ -32,3 +32,7 @@ open 喝水提醒.app
 - `Sources/WaterReminder.swift`：界面、计时逻辑和内置状态检查。
 - `build.sh`：构建与本地签名脚本。
 - [使用说明](使用说明.md)：操作方式和手动测试入口。
+
+## 许可
+
+[PolyForm Noncommercial 1.0.0](LICENSE)。个人、学习等非商业用途随便用、随便改；商用请先联系作者。
